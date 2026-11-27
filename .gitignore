@@ -1,0 +1,36 @@
+# Dépendances
+node_modules/
+front/node_modules/
+package-lock.json
+front/package-lock.json
+
+# Builds Next.js
+.next/
+front/.next/
+out/
+front/out/
+build/
+front/build/
+
+# Variables d'environnement secrètes (clés API)
+.env
+.env.local
+.env.*.local
+front/.env.local
+front/.env.*.local
+
+# Fichiers TypeScript / Cache
+*.tsbuildinfo
+front/*.tsbuildinfo
+next-env.d.ts
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Éditeurs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+{
+  "name": "labo1-root",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "ai": "^4.0.0",
+    "@ai-sdk/google": "^1.0.0",
+    "zod": "^3.23.8"
+  }
+}
